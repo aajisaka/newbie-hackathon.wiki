@@ -3,17 +3,38 @@
 * Date: 2015/05/16 - 2015/05/17
 * Place: [おんやど恵](http://www.onyadomegumi.co.jp/)
 
---
+----
 
-* 当日中にパッチ投稿まで行けそうな issue に当たりをつけておく。by 関
+自分のために当日やりたいことを整理しておく。（関）
 
-  * https://issues.apache.org/jira/browse/HADOOP-2689
-  * https://issues.apache.org/jira/browse/HADOOP-8952
-  * https://issues.apache.org/jira/browse/HADOOP-11304
-  * https://issues.apache.org/jira/browse/HADOOP-11884
-  * https://issues.apache.org/jira/browse/MAPREDUCE-6200
+1. コメントをもらって吸収できていないパッチを投稿
+
+   * https://issues.apache.org/jira/browse/HADOOP-7947
+   * https://issues.apache.org/jira/browse/HADOOP-10971
+
+2. コメントしたチケットの修正後パッチをレビュー
+
+   * https://issues.apache.org/jira/browse/HADOOP-11931
+
+3. そんなに大変でなさそうなチケットを実施
+
+   * https://issues.apache.org/jira/browse/HADOOP-8952
+   * https://issues.apache.org/jira/browse/HADOOP-11928
+   * https://issues.apache.org/jira/browse/HDFS-327
+   * https://issues.apache.org/jira/browse/MAPREDUCE-168
+   * https://issues.apache.org/jira/browse/MAPREDUCE-6200
+
+4. パッチ投稿済みのチケットについて、実行結果を追加するなりして ping
+
+   * https://issues.apache.org/jira/browse/HADOOP-10993
+   * https://issues.apache.org/jira/browse/HADOOP-11406
+   * https://issues.apache.org/jira/browse/HADOOP-11884
+
+----
 
 * 参考: 5/8に[Hadoop Bug Bash](https://www.eventbrite.com/e/apache-hadoop-global-bug-bash-tickets-16507188445)が開催。
 
   * Bug Bash: https://www.eventbrite.com/e/apache-hadoop-global-bug-bash-tickets-16507188445
   * ざっくり言うと、普段の仕事を一旦止めて全力でバグ改修に取り組むイベント。
+
+    * 残念ながら参加できなかったのですが、Allen さんが BB2015-05-TBR ラベルを付けてくれたチケットって、ready to review だったら今からでも BB2015-05-RFC に付け替えた方がいいのでしょうか。（関）
