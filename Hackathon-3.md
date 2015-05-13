@@ -38,6 +38,13 @@
 
 ----
 
+大物をやりたい。(鯵坂)
+
+* [HADOOP-7266](https://issues.apache.org/jira/browse/HADOOP-7266): Deprecate Metrics V1
+* Auto-document Hadoop Metrics
+
+----
+
 * 参考: 5/8に[Hadoop Bug Bash](https://www.eventbrite.com/e/apache-hadoop-global-bug-bash-tickets-16507188445)が開催。
 
   * Bug Bash: https://www.eventbrite.com/e/apache-hadoop-global-bug-bash-tickets-16507188445
