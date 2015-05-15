@@ -43,6 +43,7 @@
 
 * [HADOOP-7266](https://issues.apache.org/jira/browse/HADOOP-7266): Deprecate Metrics V1
 * Auto-document Hadoop Metrics
+* [Wikipediaの日本語ページ](http://ja.wikipedia.org/wiki/Apache_Hadoop)を直す
 
 ----
 
