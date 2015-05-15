@@ -10,6 +10,8 @@
 
 * 昼食はどこ?
 
+  * ここで！ → [割烹 しらこ](http://www.sirako.net/lunch.html)http://www.sirako.net/lunch.html
+
 ----
 
 自分のために当日やりたいことを整理しておく。（関）
