@@ -54,3 +54,15 @@
 
     * 残念ながら参加できなかったのですが、Allen さんが BB2015-05-TBR ラベルを付けてくれたチケットって、ready to review だったら今からでも BB2015-05-RFC に付け替えた方がいいのでしょうか。（関）
     * 付け替えると、レビューしやすいです。少なくとも私は BB2015-05-RFC をしばらく見るつもりです。 (鯵坂)
+
+---
+澤田
+
+- Gin improvement : Additional information
+    - http://postgresql.nabble.com/GIN-improvements-part-1-additional-information-tt5759072.html
+- XID-LSN range
+    - http://postgresql.nabble.com/Freezing-without-write-I-O-tt5757449.html
+- REINDEX CONCURRENTLY
+    - http://postgresql.nabble.com/REINDEX-CONCURRENTLY-2-0-tt5778448.html
+- [Redis] Add new subcommand of PUBSUB 
+    - https://github.com/antirez/redis/pull/2453
