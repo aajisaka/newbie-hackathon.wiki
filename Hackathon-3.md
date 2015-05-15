@@ -70,3 +70,12 @@
     - http://www.postgresql.org/message-id/4B901D73.8030003@agliodbs.com
 - [Redis] Add new subcommand of PUBSUB 
     - https://github.com/antirez/redis/pull/2453
+
+---
+大山
+
+大西先生宿題
+
+* pg_bulkload
+* pg_reorg
+* pg_rman
