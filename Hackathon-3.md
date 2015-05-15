@@ -10,7 +10,7 @@
 
 * 昼食はどこ?
 
-  * ここで！ → [割烹 しらこ](http://www.sirako.net/lunch.html)
+  * ここで！ → [割烹 しらこ](http://tabelog.com/kanagawa/A1410/A141002/14003420/)
 
 ----
 
