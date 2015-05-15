@@ -68,6 +68,8 @@
     - http://postgresql.nabble.com/REINDEX-CONCURRENTLY-2-0-tt5778448.html
 - Expose pg_controldata via SQL
     - http://www.postgresql.org/message-id/4B901D73.8030003@agliodbs.com
+- Support N synchronous standby
+    - http://postgresql.nabble.com/Support-for-N-synchronous-standby-servers-take-2-tt5849384.html
 - [Redis] Add new subcommand of PUBSUB 
     - https://github.com/antirez/redis/pull/2453
 
