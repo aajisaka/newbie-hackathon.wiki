@@ -23,21 +23,29 @@
 
 2. コメントしたチケットの修正後パッチをレビュー
 
-   * https://issues.apache.org/jira/browse/HADOOP-11931
+   * https://issues.apache.org/jira/browse/HADOOP-11807
 
 3. そんなに大変でなさそうなチケットを実施
 
    * https://issues.apache.org/jira/browse/HADOOP-8952
-   * https://issues.apache.org/jira/browse/HADOOP-11928
+   * ~~https://issues.apache.org/jira/browse/HADOOP-11928~~ resolved
    * https://issues.apache.org/jira/browse/HDFS-327
-   * https://issues.apache.org/jira/browse/MAPREDUCE-168
-   * https://issues.apache.org/jira/browse/MAPREDUCE-6200
+   * ~~https://issues.apache.org/jira/browse/MAPREDUCE-168~~ MRv2 では job -list all のヘッダが変わっていたため、対応しない
+   * https://issues.apache.org/jira/browse/MAPREDUCE-6200 レビュー待ち
 
 4. パッチ投稿済みのチケットについて、実行結果を追加するなりして ping
 
-   * https://issues.apache.org/jira/browse/HADOOP-10993
-   * https://issues.apache.org/jira/browse/HADOOP-11406
-   * https://issues.apache.org/jira/browse/HADOOP-11884
+   * ~~https://issues.apache.org/jira/browse/HADOOP-10993~~ resolved
+   * https://issues.apache.org/jira/browse/HADOOP-11406 レビュー待ち
+   * https://issues.apache.org/jira/browse/HADOOP-11884 レビュー待ち
+
+5. 追加
+
+   * HDFS-2746
+   * HDFS-6748
+   * HDFS-6249
+   * HDFS-7986
+   * HDFS-7987
 
 ----
 
@@ -46,6 +54,8 @@
 * [HADOOP-7266](https://issues.apache.org/jira/browse/HADOOP-7266): Deprecate Metrics V1
 * Auto-document Hadoop Metrics
 * [Wikipediaの日本語ページ](http://ja.wikipedia.org/wiki/Apache_Hadoop)を直す
+
+  * 初めて見ましたが、突っ込みどころが多すぎてびっくりしました。笑
 
 ----
 
@@ -56,6 +66,7 @@
 
     * 残念ながら参加できなかったのですが、Allen さんが BB2015-05-TBR ラベルを付けてくれたチケットって、ready to review だったら今からでも BB2015-05-RFC に付け替えた方がいいのでしょうか。（関）
     * 付け替えると、レビューしやすいです。少なくとも私は BB2015-05-RFC をしばらく見るつもりです。 (鯵坂)
+    * ありがとうございます！関
 
 ---
 澤田
