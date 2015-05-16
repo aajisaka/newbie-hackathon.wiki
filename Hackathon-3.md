@@ -53,20 +53,9 @@
 
 * [HADOOP-7266](https://issues.apache.org/jira/browse/HADOOP-7266): Deprecate Metrics V1
 * Auto-document Hadoop Metrics
-* [Wikipediaの日本語ページ](http://ja.wikipedia.org/wiki/Apache_Hadoop)を直す
+* ~~[Wikipediaの日本語ページ](http://ja.wikipedia.org/wiki/Apache_Hadoop)を直す。~~直した
 
   * 初めて見ましたが、突っ込みどころが多すぎてびっくりしました。笑
-
-----
-
-* 参考: 5/8に[Hadoop Bug Bash](https://www.eventbrite.com/e/apache-hadoop-global-bug-bash-tickets-16507188445)が開催。
-
-  * Bug Bash: https://www.eventbrite.com/e/apache-hadoop-global-bug-bash-tickets-16507188445
-  * ざっくり言うと、普段の仕事を一旦止めて全力でバグ改修に取り組むイベント。
-
-    * 残念ながら参加できなかったのですが、Allen さんが BB2015-05-TBR ラベルを付けてくれたチケットって、ready to review だったら今からでも BB2015-05-RFC に付け替えた方がいいのでしょうか。（関）
-    * 付け替えると、レビューしやすいです。少なくとも私は BB2015-05-RFC をしばらく見るつもりです。 (鯵坂)
-    * ありがとうございます！関
 
 ---
 澤田
@@ -92,3 +81,13 @@
 * pg_bulkload
 * pg_reorg
 * pg_rman
+
+----
+* 参考: 5/8に[Hadoop Bug Bash](https://www.eventbrite.com/e/apache-hadoop-global-bug-bash-tickets-16507188445)が開催。
+
+  * Bug Bash: https://www.eventbrite.com/e/apache-hadoop-global-bug-bash-tickets-16507188445
+  * ざっくり言うと、普段の仕事を一旦止めて全力でバグ改修に取り組むイベント。
+
+    * 残念ながら参加できなかったのですが、Allen さんが BB2015-05-TBR ラベルを付けてくれたチケットって、ready to review だったら今からでも BB2015-05-RFC に付け替えた方がいいのでしょうか。（関）
+    * 付け替えると、レビューしやすいです。少なくとも私は BB2015-05-RFC をしばらく見るつもりです。 (鯵坂)
+    * ありがとうございます！関
