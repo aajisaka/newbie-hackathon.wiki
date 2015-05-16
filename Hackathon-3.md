@@ -18,8 +18,8 @@
 
 1. コメントをもらって吸収できていないパッチを投稿
 
-   * https://issues.apache.org/jira/browse/HADOOP-7947
-   * https://issues.apache.org/jira/browse/HADOOP-10971 レビュー待ち
+   * https://issues.apache.org/jira/browse/HADOOP-7947 レビュー待ち
+   * https://issues.apache.org/jira/browse/HADOOP-10971 鰺坂さんコメを吸収する
 
 2. コメントしたチケットの修正後パッチをレビュー
 
