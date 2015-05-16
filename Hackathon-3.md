@@ -10,7 +10,7 @@
 
 * 昼食はどこ?
 
-  * ここで！ → [割烹 しらこ](http://tabelog.com/kanagawa/A1410/A141002/14003420/)
+  * ここで！ → [割烹 しらこ](http://tabelog.com/kanagawa/A1410/A141002/14003420/) → 今日から20日まで休みだった
 
 ----
 
@@ -19,7 +19,7 @@
 1. コメントをもらって吸収できていないパッチを投稿
 
    * https://issues.apache.org/jira/browse/HADOOP-7947
-   * https://issues.apache.org/jira/browse/HADOOP-10971
+   * https://issues.apache.org/jira/browse/HADOOP-10971 レビュー待ち
 
 2. コメントしたチケットの修正後パッチをレビュー
 
