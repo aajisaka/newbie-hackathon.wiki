@@ -19,17 +19,15 @@
 1. コメントをもらって吸収できていないパッチを投稿
 
    * https://issues.apache.org/jira/browse/HADOOP-7947 レビュー待ち
-   * https://issues.apache.org/jira/browse/HADOOP-10971 鰺坂さんコメを吸収する
+   * https://issues.apache.org/jira/browse/HADOOP-10971 鰺坂さんレビューをパス
 
 2. コメントしたチケットの修正後パッチをレビュー
 
-   * https://issues.apache.org/jira/browse/HADOOP-11807
+   * https://issues.apache.org/jira/browse/HADOOP-11807 再コメントした
 
 3. そんなに大変でなさそうなチケットを実施
 
-   * https://issues.apache.org/jira/browse/HADOOP-8952
    * ~~https://issues.apache.org/jira/browse/HADOOP-11928~~ resolved
-   * https://issues.apache.org/jira/browse/HDFS-327
    * ~~https://issues.apache.org/jira/browse/MAPREDUCE-168~~ MRv2 では job -list all のヘッダが変わっていたため、対応しない
    * https://issues.apache.org/jira/browse/MAPREDUCE-6200 レビュー待ち
 
@@ -41,11 +39,9 @@
 
 5. 追加
 
-   * HDFS-2746
-   * HDFS-6748
-   * HDFS-6249
-   * HDFS-7986
-   * HDFS-7987
+   * https://issues.apache.org/jira/browse/HADOOP-11142 レビュー待ち
+   * https://issues.apache.org/jira/browse/HADOOP-11978 起票者がコメントしてくれたので対応する
+   * ~~https://issues.apache.org/jira/browse/HADOOP-11988~~ resolved
 
 ----
 
