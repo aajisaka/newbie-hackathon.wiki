@@ -34,8 +34,8 @@
 4. パッチ投稿済みのチケットについて、実行結果を追加するなりして ping
 
    * ~~https://issues.apache.org/jira/browse/HADOOP-10993~~ resolved
-   * https://issues.apache.org/jira/browse/HADOOP-11406 レビュー待ち
-   * https://issues.apache.org/jira/browse/HADOOP-11884 レビュー待ち
+   * ~~https://issues.apache.org/jira/browse/HADOOP-11406~~ Fixed
+   * ~~https://issues.apache.org/jira/browse/HADOOP-11884~~ Fixed
 
 5. 追加
 
