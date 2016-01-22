@@ -39,7 +39,7 @@
 
 5. 追加
 
-   * https://issues.apache.org/jira/browse/HADOOP-11142 レビュー待ち
+   * ~~https://issues.apache.org/jira/browse/HADOOP-11142~~ Fixed
    * https://issues.apache.org/jira/browse/HADOOP-11978 起票者がコメントしてくれたので対応する
    * ~~https://issues.apache.org/jira/browse/HADOOP-11988~~ resolved
 
@@ -48,7 +48,7 @@
 大物をやりたい。(鯵坂)
 
 * [HADOOP-7266](https://issues.apache.org/jira/browse/HADOOP-7266): Deprecate Metrics V1
-* Auto-document Hadoop Metrics
+* Auto-document Hadoop Metrics -> 軽く眺めてみたけど、厳しい感じがする。
 * ~~[Wikipediaの日本語ページ](http://ja.wikipedia.org/wiki/Apache_Hadoop)を直す。~~直した
 
   * 初めて見ましたが、突っ込みどころが多すぎてびっくりしました。笑
