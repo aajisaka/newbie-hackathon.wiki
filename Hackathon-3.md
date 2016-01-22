@@ -47,7 +47,7 @@
 
 大物をやりたい。(鯵坂)
 
-* [HADOOP-7266](https://issues.apache.org/jira/browse/HADOOP-7266): Deprecate Metrics V1
+* ~~[HADOOP-7266](https://issues.apache.org/jira/browse/HADOOP-7266): Deprecate Metrics V1~~ Deprecateは終わった。Removeはまだ。
 * Auto-document Hadoop Metrics -> 軽く眺めてみたけど、厳しい感じがする。
 * ~~[Wikipediaの日本語ページ](http://ja.wikipedia.org/wiki/Apache_Hadoop)を直す。~~直した
 
