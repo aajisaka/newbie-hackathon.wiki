@@ -18,18 +18,18 @@
 
 1. コメントをもらって吸収できていないパッチを投稿
 
-   * https://issues.apache.org/jira/browse/HADOOP-7947 レビュー待ち
-   * https://issues.apache.org/jira/browse/HADOOP-10971 鰺坂さんレビューをパス
+   * ~~https://issues.apache.org/jira/browse/HADOOP-7947~~ Fixed
+   * ~~https://issues.apache.org/jira/browse/HADOOP-10971~~ Fixed
 
 2. コメントしたチケットの修正後パッチをレビュー
 
-   * https://issues.apache.org/jira/browse/HADOOP-11807 再コメントした
+   * ~~https://issues.apache.org/jira/browse/HADOOP-11807~~ Fixed
 
 3. そんなに大変でなさそうなチケットを実施
 
    * ~~https://issues.apache.org/jira/browse/HADOOP-11928~~ resolved
    * ~~https://issues.apache.org/jira/browse/MAPREDUCE-168~~ MRv2 では job -list all のヘッダが変わっていたため、対応しない
-   * https://issues.apache.org/jira/browse/MAPREDUCE-6200 レビュー待ち
+   * ~~https://issues.apache.org/jira/browse/MAPREDUCE-6200~~ Fixed
 
 4. パッチ投稿済みのチケットについて、実行結果を追加するなりして ping
 
